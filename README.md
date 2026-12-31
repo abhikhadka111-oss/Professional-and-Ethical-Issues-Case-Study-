@@ -1,2 +1,7 @@
-# Professional-and-Ethical-Issues-Case-Study-
-Professional &amp; Ethical Issues Case Study Analysed the 2015 Jeep Cherokee Uconnect hack across social, ethical, legal, and professional dimensions, applying ACM/IEEE/BCS codes of conduct and cybersecurity law (CFAA, NHTSA, GDPR/CCPA) to real-world vulnerability disclosure and corporate accountability.
+# Case Study: the 2015 Jeep Cherokee Hack
+
+A report on the 2015 Jeep Cherokee Uconnect hack and what it means for engineers and companies. It looks at the social, ethical, legal and professional issues.
+
+It applies the ACM, IEEE and BCS codes of conduct, and laws including the CFAA, GDPR and CCPA, to vulnerability disclosure and company responsibility.
+
+The full report is the PDF in this repository.
